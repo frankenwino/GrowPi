@@ -7,7 +7,7 @@ adafruit-circuitpython-typing==1.11.2
 Adafruit-PlatformDetect==3.77.0
 Adafruit-PureIO==1.1.11
 annotated-types==0.7.0
-anyio==4.8.0
+anyio==4.14.2
 binho-host-adapter==0.1.6
 black==26.3.1
 certifi==2026.10.18
